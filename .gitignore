@@ -1,0 +1,11 @@
+﻿*.rar
+*.zip
+*.7z
+*.tar.gz
+*.exe
+*.msi
+node_modules/
+dist/
+build/
+.env
+.env.local
